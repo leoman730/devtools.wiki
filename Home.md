@@ -11,5 +11,5 @@ WYSIWYG editor for markdown (.md) file.
 
 ##IDE
 ###Laravel ide helper
-https://github.com/barryvdh/laravel-ide-helper
+https://github.com/barryvdh/laravel-ide-helper  
 Make IDE understand laravel a little better such as autocomplete, facade
